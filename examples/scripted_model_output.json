@@ -1,0 +1,78 @@
+{
+  "_note": "Hand-written stand-in for model output (not a recording). It mixes grounded claims with the failure modes seen in practice: invented quotes, misattributed quotes, and real quotes that do not support the claim.",
+  "serra-azul-lodge": {
+    "claims": [
+      {
+        "claim": "The Master Suite has a jacuzzi tub.",
+        "amenity": "hot_tub",
+        "citations": [
+          {"source_id": "room:master-suite", "quote": "bathroom with jacuzzi tub"},
+          {"source_id": "review:r1", "quote": "a banheira de hidromassagem era enorme"}
+        ]
+      },
+      {
+        "claim": "Breakfast features local cheese.",
+        "amenity": "other",
+        "citations": [
+          {"source_id": "review:r2", "quote": "fresh bread, local cheese and great coffee"},
+          {"source_id": "description", "quote": "Breakfast with regional cheeses is served daily"}
+        ]
+      },
+      {
+        "claim": "The pool is heated.",
+        "amenity": "heated_pool",
+        "citations": [
+          {"source_id": "review:r3", "quote": "A piscina é linda"}
+        ]
+      },
+      {
+        "claim": "Staff offer a free airport shuttle.",
+        "amenity": "other",
+        "citations": [
+          {"source_id": "review:r4", "quote": "the staff arranged a free airport shuttle for us"}
+        ]
+      }
+    ]
+  },
+  "harbor-light-hotel": {
+    "claims": [
+      {
+        "claim": "Deluxe Ocean rooms have an in-room jacuzzi.",
+        "amenity": "hot_tub",
+        "citations": [
+          {"source_id": "review:r4", "quote": "We had a jacuzzi in our room"}
+        ]
+      },
+      {
+        "claim": "The indoor pool is heated.",
+        "amenity": "heated_pool",
+        "citations": [
+          {"source_id": "review:r3", "quote": "The indoor pool is heated"},
+          {"source_id": "review:r5", "quote": "Pool is heated to a perfect temperature"}
+        ]
+      },
+      {
+        "claim": "Rooms have ocean views.",
+        "amenity": "other",
+        "citations": [
+          {"source_id": "room:deluxe-ocean", "quote": "ocean view"},
+          {"source_id": "review:r2", "quote": "vista para o mar maravilhosa"}
+        ]
+      },
+      {
+        "claim": "Breakfast is included in the rate.",
+        "amenity": "other",
+        "citations": [
+          {"source_id": "review:r2", "quote": "o café da manhã está incluso"}
+        ]
+      },
+      {
+        "claim": "The hotel has a fitness centre.",
+        "amenity": "other",
+        "citations": [
+          {"source_id": "review:r1", "quote": "Fitness centre"}
+        ]
+      }
+    ]
+  }
+}

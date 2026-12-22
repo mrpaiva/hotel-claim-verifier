@@ -1,0 +1,96 @@
+{
+  "_note": "Synthetic data. Hotels, reviewers and reviews are fictional and were written for this demo.",
+  "hotels": [
+    {
+      "id": "serra-azul-lodge",
+      "name": "Serra Azul Lodge",
+      "description": "Family-run mountain lodge 3 km from the village centre. The outdoor pool is open from 8am to 8pm. Breakfast with regional cheeses is served daily in the garden.",
+      "facilities": ["Free WiFi", "Outdoor pool", "Breakfast included", "Free parking", "Garden"],
+      "rooms": [
+        {
+          "id": "master-suite",
+          "name": "Master Suite",
+          "description": "King bed, private balcony with mountain view, bathroom with jacuzzi tub and rain shower."
+        },
+        {
+          "id": "standard-double",
+          "name": "Standard Double",
+          "description": "Double bed, walk-in shower, garden view."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "reviewer": "Ana P.",
+          "date": "2025-06-14",
+          "verified_stay": true,
+          "text": "Ficamos na suíte master e a banheira de hidromassagem era enorme, perfeita para o casal."
+        },
+        {
+          "id": "r2",
+          "reviewer": "Tom W.",
+          "date": "2025-07-02",
+          "text": "Breakfast was the highlight: fresh bread, local cheese and great coffee."
+        },
+        {
+          "id": "r3",
+          "reviewer": "Carla M.",
+          "date": "2025-07-20",
+          "text": "A piscina é linda, mas a água estava gelada em julho."
+        },
+        {
+          "id": "r4",
+          "reviewer": "Joel S.",
+          "date": "2025-08-11",
+          "text": "Quiet place and the staff were super helpful. WiFi was weak in the standard rooms."
+        }
+      ]
+    },
+    {
+      "id": "harbor-light-hotel",
+      "name": "Harbor Light Hotel",
+      "description": "Seafront hotel on the old harbour. Our spa centre features a hot tub and sauna, available for an extra fee.",
+      "facilities": ["Spa and wellness centre", "Indoor pool", "Fitness centre", "Restaurant", "Bar"],
+      "rooms": [
+        {
+          "id": "deluxe-ocean",
+          "name": "Deluxe Ocean Room",
+          "description": "Queen bed, floor-to-ceiling windows with ocean view, bathtub."
+        }
+      ],
+      "reviews": [
+        {
+          "id": "r1",
+          "reviewer": "Lena K.",
+          "date": "2025-03-09",
+          "text": "Loved the hot tub at the spa, worth the extra charge."
+        },
+        {
+          "id": "r2",
+          "reviewer": "Marcos T.",
+          "date": "2025-04-21",
+          "text": "Quarto com vista para o mar maravilhosa, mas o café da manhã é caro."
+        },
+        {
+          "id": "r3",
+          "reviewer": "Priya R.",
+          "date": "2025-05-30",
+          "verified_stay": true,
+          "text": "The indoor pool is heated and great on rainy days."
+        },
+        {
+          "id": "r4",
+          "reviewer": "Diego F.",
+          "date": "2025-06-18",
+          "text": "We had a jacuzzi in our room, amazing!"
+        },
+        {
+          "id": "r5",
+          "reviewer": "Hanna B.",
+          "date": "2025-08-03",
+          "text": "Pool is heated to a perfect temperature, the kids loved it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hotel-claim-verifier"
+version = "0.1.0"
+description = "Verify LLM-generated claims about hotels against the sources they cite."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Mauro Couto de Paiva" }]
+dependencies = []
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.80"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+hotel-claim-verifier = "hotel_claim_verifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "BLE", "T20"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["T20"]
+
+[tool.ruff.lint.isort]
+known-local-folder = ["conftest"]
