@@ -137,7 +137,9 @@ python -m hotel_claim_verifier --json     # full report with every check
 pytest                                    # offline test suite
 ```
 
-Live, with Claude extracting the claims (default model `claude-opus-5-5`):
+Live, with Claude extracting the claims (default model `claude-opus-5-6`,
+which requires 30-day data retention unless your organization is eligible for zero data
+retention):
 
 ```bash
 pip install -e ".[anthropic]"

@@ -24,7 +24,7 @@ from .sources import HotelRecord
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_MODEL = "claude-opus-5-5"
+DEFAULT_MODEL = "claude-opus-5-6"
 
 SYSTEM_PROMPT = """\
 You extract factual claims about a hotel for a travel recommendation.
@@ -180,6 +180,10 @@ class AnthropicJSONModel:
             raise ExtractionError(f"model declined the request: {getattr(response, 'stop_details', None)}")
         if response.stop_reason == "max_tokens":
             raise ExtractionError("model output was truncated (max_tokens)")
+        # Claude Opus 5.6 can end a structured-output response without matching the schema.
+        # The text may still be valid JSON, so check this before parsing.
+        if response.stop_reason == "schema_enforcement_failed":
+            raise ExtractionError("model output does not match the schema (schema_enforcement_failed)")
         text = next((b.text for b in response.content if b.type == "text"), None)
         if text is None:
             raise ExtractionError("model returned no text block")
