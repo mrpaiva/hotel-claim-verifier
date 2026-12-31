@@ -104,6 +104,8 @@ def test_anthropic_model_requests_structured_json():
     [
         ("refusal", None, "declined"),
         ("max_tokens", "{", "truncated"),
+        # Valid JSON on purpose: the stop reason alone must be enough to reject it.
+        ("schema_enforcement_failed", '{"claims": [{"claim": "Has a pool"}]}', "does not match the schema"),
         ("end_turn", None, "no text block"),
         ("end_turn", "not json", "invalid JSON"),
     ],
